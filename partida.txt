@@ -1,1 +1,3 @@
-GAME OVER
+Vidas: 3
+Nivel: 5
+Monedas: 100
